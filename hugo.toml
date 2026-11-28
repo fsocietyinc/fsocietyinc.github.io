@@ -3,27 +3,58 @@ languageCode = "en"
 defaultContentLanguage = "en"
 
 title = "Prasad Chavan"
-theme = "lynx"
+theme = "PaperMod"
 
 enableEmoji = true
 disableKinds = ["taxonomy", "term", "RSS"]
 
 [params]
+  env = "production"
   description = "Prasad Chavan's personal website"
-  keywords = "developer,personal,devops"
+  keywords = ["developer", "personal", "devops"]
+  author = "Prasad Chavan"
+  defaultTheme = "auto"
 
-[params.author]
-  name = "Prasad Chavan"
-  headline = "DevOps Engineer · Python | Docker | Kubernetes | Azure | Ansible | Terraform"
-  image = "images/avatar.jpg"
+[params.assets]
+  favicon = "images/favicon-32x32.png"
+  favicon16x16 = "images/favicon-16x16.png"
+  favicon32x32 = "images/favicon-32x32.png"
+  apple_touch_icon = "images/apple-touch-icon.png"
 
-  links = [
-    { github = "https://github.com/fsocietyinc/" },
-    { gitlab = "https://gitlab.com/fsocietyinc/" },
-    { x = "https://x.com/fsocietyinc/" },
-    { linkedin = "https://www.linkedin.com/in/chavanprasadr/" },
-    { link = { href = "about/", text = "About", target = "_self" } },
-  ]
+[params.profileMode]
+  enabled = true
+  title = "Prasad Chavan"
+  subtitle = "DevOps Engineer · Python | Docker | Kubernetes | Azure | Ansible | Terraform"
+  imageUrl = "images/avatar.jpg"
+  imageWidth = 150
+  imageHeight = 150
+  imageTitle = "Prasad Chavan"
+
+  [[params.profileMode.buttons]]
+    name = "About"
+    url = "about/"
+
+[[params.socialIcons]]
+  name = "github"
+  url = "https://github.com/fsocietyinc/"
+
+[[params.socialIcons]]
+  name = "gitlab"
+  url = "https://gitlab.com/fsocietyinc/"
+
+[[params.socialIcons]]
+  name = "x"
+  url = "https://x.com/fsocietyinc/"
+
+[[params.socialIcons]]
+  name = "linkedin"
+  url = "https://www.linkedin.com/in/chavanprasadr/"
+
+[[menu.main]]
+  identifier = "about"
+  name = "About"
+  url = "/about/"
+  weight = 10
 
 [markup]
   [markup.highlight]
